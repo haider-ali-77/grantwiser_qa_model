@@ -1,0 +1,6 @@
+logs_dir: logs
+model_name: deepset/roberta-base-squad2
+questions_filename: questions.json
+default_event_id_question: What is the event id of the event performed on {date}?
+default_event_name_question: What is due on {date}?
+default_event_name_with_id_question: What is due on {date} for event id {event_id}?
